@@ -5429,7 +5429,7 @@ class Comment extends DataObject
 			// So restrict it by max allowed for comments:
 			$comment_restricted_status = $max_allowed_comment_status;
 		}
-		elseif( $comment_status_order < $item_restricted_status )
+		elseif( $comment_status_order < $item_status_order )
 		{	// Restrict comment status to max allowed by parent item:
 			$comment_restricted_status = $item_restricted_status;
 		}
