@@ -135,7 +135,8 @@ class poll_Widget extends ComponentWidget
 
 			if( $Poll->get( 'max_answers' ) < count( $poll_options ) )
 			{
-				echo '<p class="note">'.sprintf( T_('Select up to %d answers below.'), $Poll->get( 'max_answers' ) ).'</p>';
+				$max_answers = intval( $Poll->get( 'max_answers' ) );
+				echo '<p class="note">'.( $max_answers == 1 ? T_('Only one answer possible.') : sprintf( T_('Up to %d answers possible.'), $max_answers ) ).'</p>';
 			}
 
 				// Display a form only if at least one poll option exists:
