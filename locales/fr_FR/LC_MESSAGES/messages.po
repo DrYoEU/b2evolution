@@ -26518,7 +26518,7 @@ msgstr ""
 #: ../../../inc/widgets/widgets/_poll.widget.php:131
 #, php-format
 msgid "Select up to %d answers below."
-msgstr ""
+msgstr "Nombre de réponses possibles : %d."
 
 #: ../../../inc/widgets/widgets/_poll.widget.php:236
 msgid "Change vote"

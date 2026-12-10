@@ -4038,6 +4038,7 @@ $trans['fr_FR'] = array(
 'Quick poll' => 'Sondage rapide',
 'Poll ID' => 'ID sondage',
 'Change vote' => 'Modifier vote',
+'Select up to %d answers below.' => 'Nombre de réponses possibles : %d.',
 'Vote' => 'Vote',
 'This poll doesn\'t contain any answer.' => 'Ce sondage n\'a aucune réponse.',
 'Link to current user profile, including profile picture' => 'Lien vers le profil utilisateur courant, incluant la photo de profil',
